@@ -52,3 +52,19 @@
 
 ![file write error](file_write_error.png)  
 
+#### Tally Server Setup
+* Step 1 select connectivity menu to confiture
+
+![step1](tally_server1.png)
+
+* Step 2 open connectivity settings
+
+![step2](tally_server2.png)
+
+* Step 3 - configure client/server
+
+![step3](tally_server3.png)
+
+* Step 4 - restart tally
+
+![step4](tally_server4.png)
